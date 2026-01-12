@@ -28,35 +28,7 @@ def gather(modelname, outfile, analysis_type='all', layertype='last'):
             compare_snr_similarities(category_embeddings, random_embeddings, outfile, category_name=category, plot=True)
 
 
-
-#gather('globertisev02', 'results/glob_plots/base')
-#gather('globalise/SFT-globertise', 'results/glob_plots/finetuned')
-
-#gather('xlm-roberta-base', 'results/xlm_plots/base')
-#gather('globalise/SFT-XLM-R', 'results/xlm_plots/finetuned')
-
-#gather('bert-base-multilingual-cased', 'results/mbert_plots/base')
-#gather('globalise/SFT-mBERT', 'results/mbert_plots/finetuned')
-
-#gather('pdelobelle/robbert-v2-dutch-base', 'results/robbert_plots/entities', analysis_type='ent', layertype='last')
-#gather('pdelobelle/robbert-v2-dutch-base', 'results/robbert_plots/entities_sanity_check', analysis_type='ent', layertype='last')
-
-#gather('emanjavacas/GysBERT', 'results/gysbert_plots/entities')
-#gather('GroNLP/bert-base-dutch-cased', 'results/bertje_plots/entities')
-
-
-#gather('globertisev02', 'results/glob_plots/base/entities_layers2-4', 'ent', '2-4')
-#gather('bert-base-multilingual-cased', 'results/mbert_plots/base/ent_layers2-4', 'ent', '2-4')
-#gather('globalise/SFT-globertise', 'results/glob_plots/finetuned/srls_layers2-4', 'srl', '2-4')
-#gather('globalise/SFT-XLM-R', 'results/xlm_plots/finetuned/srls_layers2-4', 'srl', '2-4')
-#gather('xlm-roberta-base', 'results/xlm_plots/base/srls_layers2-4', 'srl', '2-4')
-#gather('globalise/SFT-mBERT', 'results/mbert_plots/finetuned/srls_layers2-4', 'srl', '2-4')
-#gather('bert-base-multilingual-cased', 'results/mbert_plots/base/srls_layers2-4', 'srl', '2-4')
-
-
-
-
-### results in paper
+### plots in paper
 
 #gather('globalise/SFT-globertise', 'results/glob_plots/finetuned/entities_last_layer', 'ent', 'last')
 #gather('globalise/SFT-XLM-R', 'results/xlm_plots/finetuned/ent_last_layer', 'ent', 'last')
