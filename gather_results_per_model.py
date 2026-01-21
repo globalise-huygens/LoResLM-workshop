@@ -34,7 +34,7 @@ def gather(modelname, outfile, analysis_type='all', layertype='last'):
 #gather('globalise/SFT-XLM-R', 'results/xlm_plots/finetuned/ent_last_layer', 'ent', 'last')
 #gather('globalise/SFT-mBERT', 'results/mbert_plots/finetuned/ent_last_layer', 'ent', 'last')
 
-#gather('globertisev02', 'results/glob_plots/base/ent_last_layer', 'ent', 'last')
+#gather('globalise/GloBERTise', 'results/glob_plots/base/ent_last_layer', 'ent', 'last')
 #gather('xlm-roberta-base', 'results/xlm_plots/base/ent_last_layer', 'ent', 'last')
 #gather('bert-base-multilingual-cased', 'results/mbert_plots/base/ent_last_layer', 'ent', 'last')
 
@@ -43,7 +43,7 @@ def gather(modelname, outfile, analysis_type='all', layertype='last'):
 #gather('globalise/SFT-mBERT', 'results/mbert_plots/finetuned/srls_last_layer', 'srl', 'last')
 
 
-#gather('globertisev02', 'results/glob_plots/base/srls_last_layer', 'srl', 'last')
+#gather('globalise/GloBERTise', 'results/glob_plots/base/srls_last_layer', 'srl', 'last')
 #gather('xlm-roberta-base', 'results/xlm_plots/base/srls_last_layer', 'srl', 'last')
 #gather('bert-base-multilingual-cased', 'results/mbert_plots/base/srls_last_layer', 'srl', 'last')
 
