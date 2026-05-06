@@ -1,4 +1,4 @@
-# How do Pre-training, Fine-tuning and Tokenization Affect Semantic Similarity in a Historical, Non-standardised Domain?
+# Out-Of-Tune Rather Than Fine-Tuned: How Pre-training, Fine-tuning and Tokenization Affect Semantic Similarity in a Historical, Non-standardised Domain
 
 ## This repo holds the data, code and reuslts as discussed in the paper titled as above
 
