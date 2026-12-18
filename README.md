@@ -14,3 +14,7 @@ _gather_results_per_model.py_: contains a function that runs compare_snr_similar
 
 _make_tables.py_: contains functions to gather results in dictionaries and convert them to latex tables
 
+## Link to publication
+
+https://aclanthology.org/2026.loreslm-1.45.pdf
+
